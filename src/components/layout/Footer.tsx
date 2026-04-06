@@ -142,7 +142,7 @@ const Footer = () => {
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
               >
-                <a href="https://drive.google.com/file/d/1Gz7U7fWsU6krVW6wlUpBhwU0_2-YmFpM/view?usp=sharing" download target="_blank" className="flex items-center">
+                <a href="https://drive.google.com/file/d/1mNohZD8fjXzOQ3ePzsv1R30i3_9b_pI9/view?usp=sharing" download target="_blank" className="flex items-center">
                   Download Resume
                 </a>
               </motion.button>
