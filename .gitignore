@@ -1,0 +1,25 @@
+# dependencies
+/node_modules
+
+# production
+/dist
+
+# misc
+.DS_Store
+.env
+*.local
+*.log
+
+# editor
+.vscode
+.idea
+
+# macOS
+*.DS_Store
+
+# build cache
+.cache
+*.tsbuildinfo
+
+# system
+Thumbs.db
